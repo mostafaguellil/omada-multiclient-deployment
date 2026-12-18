@@ -1,0 +1,8 @@
+# Vendor packages and deployment-specific data
+*.deb
+*.backup
+*.bak
+*.cfg
+*.log
+.env
+backups/
